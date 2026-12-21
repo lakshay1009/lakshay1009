@@ -24,14 +24,6 @@ I build full-stack web apps — APIs, real-time features and the interfaces on t
 
 <br>
 
-#### Highlights
-
-- National Semi-Finalist, Flipkart GRiD 8.0
-- LeetCode Knight · 400+ problems solved
-- Under Officer, NCC
-
-<br>
-
 #### Stack
 
 `C++` `TypeScript` `JavaScript` `Python` `React` `Next.js` `Node.js` `Express` `MongoDB` `PostgreSQL` `Prisma`
